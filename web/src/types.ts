@@ -7,11 +7,10 @@ export const positionConfig: Record<Position, { label: string; limit: number }> 
 };
 export type Period = "season" | "last4";
 export type MinimumFilters = { games: string; volume: string };
-export type Metric = {
+type Metric = {
   value: number | null;
   num?: number;
   den?: number;
-  endZoneMissingAirYards?: number;
 };
 export type PeriodAgg = {
   rank: number;
@@ -49,7 +48,7 @@ export type PositionFile = {
   };
   players: Player[];
 };
-export type Column = {
+type Column = {
   key: string;
   label: string;
   digits: number;
