@@ -272,7 +272,7 @@ export function LeaderboardTable({
                   <span className="player-team">
                     {p.team}{" "}
                     {availability(p) && (
-                      <span className="availability"> · {availability(p)}</span>
+                      <span> · {availability(p)}</span>
                     )}
                     {p === pinned && (
                       <span className="pin">Outside top {limit} · pinned</span>

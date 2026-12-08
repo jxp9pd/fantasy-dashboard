@@ -52,7 +52,7 @@ export function MetricComparison({
             data-comparison={row.label}
             data-value={row.value ?? ""}
           >
-            <span className="comparison-label" title={row.label === "Player" ? player.name : `${row.label.slice(1)}th percentile`} aria-hidden="true">{row.label}</span>
+            <span title={row.label === "Player" ? player.name : `${row.label.slice(1)}th percentile`} aria-hidden="true">{row.label}</span>
             <span className="comparison-track" aria-hidden="true">
               {row.value != null && (
                 <span
