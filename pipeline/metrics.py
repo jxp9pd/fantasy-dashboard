@@ -72,7 +72,7 @@ def completed_game_ids(games, pbp):
 def freshness(manifests, completed_week):
     required = [m["throughWeek"] for m in manifests if m.get("required", True)]
     through = min([completed_week, *required])
-    latest = max([completed_week, *required], default=0)
+    latest = max([completed_week, *required])
     lagging = [m["name"] for m in manifests if m["throughWeek"] < latest]
     return through, bool(lagging), lagging
 
@@ -146,7 +146,7 @@ def build_documents(rows, manifests, season, built_at=None):
         ):
             break
         through_complete = week
-    through, partial, lagging = freshness(manifests, through_complete)
+    through, _, lagging = freshness(manifests, through_complete)
     # A latest-week stamp cannot prove every game is covered. Name missing-game
     # feeds explicitly when the intersection forced an earlier cutoff.
     for name, ids in source_games.items():
