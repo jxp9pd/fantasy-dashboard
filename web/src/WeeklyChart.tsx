@@ -98,7 +98,7 @@ export function WeeklyChart({
       <div className="legend">
         {labels.map((label, i) => (
           <span key={label}>
-            <i className={i ? "legend-dashed" : "legend-solid"} />
+            <i className={i ? "legend-dashed" : undefined} />
             {label}
           </span>
         ))}
